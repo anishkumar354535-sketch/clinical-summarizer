@@ -1,0 +1,36 @@
+[
+  {
+    "id": "easy_001",
+    "difficulty": "easy",
+    "note": "Patient presents with sore throat for 2 days. Reports mild fever and difficulty swallowing. Denies cough. Temperature 100.8°F. Heart rate 88 bpm. Rapid strep test positive. No significant past medical history. Plan: Start penicillin for 10 days. Encourage fluids and rest.",
+    "ground_truth": {
+      "chief_complaint": "sore throat",
+      "vitals": {
+        "temperature": "100.8°F",
+        "heart_rate": "88 bpm"
+      },
+      "findings": ["strep test positive", "difficulty swallowing"],
+      "diagnosis": "streptococcal pharyngitis",
+      "icd_code": "J02.0",
+      "medications": ["penicillin"],
+      "treatment_plan": ["penicillin 10 days", "fluids", "rest"]
+    }
+  },
+  {
+    "id": "easy_002",
+    "difficulty": "easy",
+    "note": "28-year-old male with 3-day history of productive cough, fever 101.2°F, and left-sided chest discomfort. Breath sounds decreased on left. CXR shows left lower lobe consolidation. SpO2 96%. Plan: Start amoxicillin-clavulanate. Follow up in 7 days.",
+    "ground_truth": {
+      "chief_complaint": "productive cough",
+      "vitals": {
+        "temperature": "101.2°F",
+        "oxygen_saturation": "96%"
+      },
+      "findings": ["left lower lobe consolidation", "decreased breath sounds left"],
+      "diagnosis": "community-acquired pneumonia",
+      "icd_code": "J18.9",
+      "medications": ["amoxicillin-clavulanate"],
+      "treatment_plan": ["amoxicillin-clavulanate", "follow up 7 days"]
+    }
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "medium_001",
+    "difficulty": "medium",
+    "note": "62-year-old female presents for diabetes follow-up. HbA1c today 8.4%, up from 7.8% three months ago. Currently on metformin 1000mg BD and glipizide 5mg daily. Also reports new complaint of right knee pain for 4 weeks, worse on climbing stairs. BMI 31. BP 142/88 mmHg. HR 76 bpm. Blood glucose 186 mg/dL. Plan: Increase metformin to 2000mg BD. Add lisinopril 5mg for BP. Refer to orthopaedics for knee. Repeat HbA1c in 3 months.",
+    "ground_truth": {
+      "chief_complaint": "diabetes follow-up with new right knee pain",
+      "vitals": {
+        "blood_pressure": "142/88 mmHg",
+        "heart_rate": "76 bpm"
+      },
+      "findings": ["HbA1c 8.4%", "blood glucose 186 mg/dL", "BMI 31", "right knee pain worse on stairs"],
+      "diagnosis": "type 2 diabetes mellitus uncontrolled; hypertension; right knee pain",
+      "icd_code": "E11.65",
+      "medications": ["metformin", "glipizide", "lisinopril"],
+      "treatment_plan": [
+        "increase metformin to 2000mg BD",
+        "add lisinopril 5mg",
+        "orthopaedics referral",
+        "repeat HbA1c 3 months"
+      ]
+    }
+  },
+  {
+    "id": "medium_002",
+    "difficulty": "medium",
+    "note": "45-year-old male with known asthma presents with worsening shortness of breath over the past week. Uses salbutamol inhaler 4-5 times daily (baseline once daily). Also notes new heartburn for 2 weeks. SpO2 92% on air. RR 22/min. Chest: bilateral expiratory wheeze. Peak flow 55% predicted. Plan: Add inhaled corticosteroid (budesonide 400mcg BD). Trial omeprazole 20mg for GERD. Return if no improvement in 48h.",
+    "ground_truth": {
+      "chief_complaint": "worsening shortness of breath",
+      "vitals": {
+        "oxygen_saturation": "92%",
+        "respiratory_rate": "22/min"
+      },
+      "findings": ["bilateral expiratory wheeze", "peak flow 55% predicted", "increased salbutamol use"],
+      "diagnosis": "acute exacerbation of asthma; suspected GERD",
+      "icd_code": "J45.41",
+      "medications": ["salbutamol", "budesonide", "omeprazole"],
+      "treatment_plan": [
+        "budesonide 400mcg BD",
+        "omeprazole 20mg trial",
+        "return if no improvement 48h"
+      ]
+    }
+  }
+]

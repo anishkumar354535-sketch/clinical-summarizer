@@ -1,0 +1,75 @@
+[
+  {
+    "id": "hard_001",
+    "difficulty": "hard",
+    "note": "74-year-old male with PMH of COPD (GOLD II), CKD stage 3 (eGFR 42), atrial fibrillation on warfarin, and type 2 diabetes. Presents with 5-day worsening dyspnoea, increased sputum (yellow-green), and bilateral ankle oedema. INR today 3.8 (target 2–3). Creatinine 2.1 mg/dL (baseline 1.7). Temperature 37.9°C. SpO2 89% on 2L O2. HR 108 bpm irregular. BP 158/96. CXR: hyperinflated lungs, no focal consolidation, mild cardiomegaly. BNP 480 pg/mL. Current meds: tiotropium, salmeterol/fluticasone, metformin, warfarin, bisoprolol. Assessment complex — consider AECOPD vs decompensated heart failure vs pneumonia.",
+    "ground_truth": {
+      "chief_complaint": "worsening dyspnoea with increased sputum and bilateral ankle oedema",
+      "vitals": {
+        "temperature": "37.9°C",
+        "blood_pressure": "158/96",
+        "heart_rate": "108 bpm irregular",
+        "oxygen_saturation": "89%"
+      },
+      "findings": [
+        "INR supratherapeutic at 3.8",
+        "creatinine elevated 2.1 mg/dL above baseline",
+        "BNP 480 pg/mL",
+        "hyperinflated lungs on CXR",
+        "bilateral ankle oedema",
+        "yellow-green sputum"
+      ],
+      "diagnosis": null,
+      "icd_code": null,
+      "differential_diagnosis": [
+        "acute exacerbation of COPD (J44.1)",
+        "decompensated heart failure (I50.9)",
+        "community-acquired pneumonia (J18.9)"
+      ],
+      "medications": ["tiotropium", "salmeterol/fluticasone", "metformin", "warfarin", "bisoprolol"],
+      "treatment_plan": [
+        "hold warfarin, recheck INR",
+        "controlled O2 therapy target SpO2 88-92%",
+        "nebulised salbutamol + ipratropium",
+        "consider systemic corticosteroids",
+        "cardiology review for possible HF",
+        "renal monitoring given CKD and medication adjustments",
+        "repeat CXR and bloods at 24h"
+      ]
+    }
+  },
+  {
+    "id": "hard_002",
+    "difficulty": "hard",
+    "note": "58-year-old female, ex-smoker (30 pack-years, quit 8y ago), presents with 3-month history of progressive exertional dyspnoea, 5kg unintentional weight loss, and dull right-sided chest ache. No fever. Haemoptysis once last week. SpO2 94% at rest, drops to 88% on exertion. CXR shows 3.5cm right hilar mass with ipsilateral pleural effusion. Mediastinal lymphadenopathy noted on CXR. Calcium 11.4 mg/dL. LDH 420 U/L. Plan: Urgent CT chest/abdomen/pelvis with contrast. Bronchoscopy + biopsy. MDT referral. Palliative team referral pending diagnosis.",
+    "ground_truth": {
+      "chief_complaint": "progressive exertional dyspnoea with weight loss and haemoptysis",
+      "vitals": {
+        "oxygen_saturation": "94% at rest"
+      },
+      "findings": [
+        "right hilar mass 3.5cm",
+        "right pleural effusion",
+        "mediastinal lymphadenopathy",
+        "hypercalcaemia 11.4 mg/dL",
+        "elevated LDH 420 U/L",
+        "haemoptysis",
+        "unintentional weight loss 5kg"
+      ],
+      "diagnosis": null,
+      "icd_code": null,
+      "differential_diagnosis": [
+        "primary lung malignancy (C34.1)",
+        "lymphoma with pulmonary involvement (C85.9)",
+        "metastatic disease"
+      ],
+      "medications": [],
+      "treatment_plan": [
+        "urgent CT chest/abdomen/pelvis with contrast",
+        "bronchoscopy and biopsy",
+        "MDT referral",
+        "palliative team referral"
+      ]
+    }
+  }
+]

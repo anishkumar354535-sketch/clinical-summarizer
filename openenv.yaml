@@ -1,0 +1,54 @@
+name: clinical_note_summarizer
+description: >
+  An OpenEnv environment where an AI agent reads unstructured clinical notes
+  and extracts structured SOAP summaries through sequential extraction actions.
+  Hallucination is penalised with -0.50 per fabricated finding.
+
+version: "1.0.0"
+entry_point: "env:ClinicalEnv"
+
+tasks:
+  - tasks/easy.json
+  - tasks/medium.json
+  - tasks/hard.json
+
+max_steps: 8
+
+observation_space:
+  type: dict
+  fields:
+    note:            string
+    state:           dict
+    steps_remaining: int
+
+action_space:
+  type: enum
+  actions:
+    - extract_chief_complaint
+    - extract_vitals
+    - extract_findings
+    - extract_diagnosis
+    - extract_icd_code
+    - extract_medications
+    - extract_treatment_plan
+    - generate_summary
+
+reward:
+  function: "grader:grade_output"
+  range: [0.0, 1.0]
+  penalties:
+    hallucinated_finding:  -0.50
+    wrong_diagnosis:       -0.30
+    fabricated_vital:      -0.40
+    wrong_icd_code:        -0.20
+
+baseline_scores:
+  easy:   ~0.72
+  medium: ~0.50
+  hard:   ~0.33
+
+environment_variables:
+  API_BASE_URL:  "https://api.openai.com/v1"   # default provided
+  MODEL_NAME:    "gpt-4o-mini"                  # default provided
+  HF_TOKEN:      ""                              # NO default — set externally
+  OPENAI_API_KEY: ""                             # NO default — set externally
